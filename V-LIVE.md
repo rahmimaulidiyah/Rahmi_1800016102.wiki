@@ -1,6 +1,6 @@
 1. Membuka CMD keludian ketikkan ng v live untuk membuat aplikasi angular. 
 
-2. Setelah selesai menginstall buka cmd baru dan mengetik cd, cd v live, ng s --o Untuk memastikan bahwa aplikasi Angular sudah berhasil dibuat
+2. Setelah selesai menginstall buka cmd baru dan mengetik cd, cd v live, ng s --open Untuk memastikan bahwa aplikasi Angular sudah berhasil dibuat
  
 3.  selanjutnya membuat folder home, login, tambah,hapus dengan mengetik ng g c home, ng g c login, ng g c tambah, ng g c hapus pada cmd
 
