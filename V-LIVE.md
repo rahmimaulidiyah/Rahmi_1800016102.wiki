@@ -1,4 +1,12 @@
+1. Membuka CMD keludian ketikkan ng v live utntuk membuat aplikasi angular. 
 
+2. Setelah selesai menginstall buka cmd baru dan mengetik cd, cd v live, ng s --o Untuk memastikan bahwa aplikasi Angular sudah berhasil dibuat
+ 
+3.  selanjutnya membuat folder home, login, tambah,hapus dengan mengetik ng g c home, ng g c login, ng g c tambah, ng g c hapus pada cmd
+
+4. kemudian  mengetikkan perintah di cmd ng add @angular/material  untuk memasang Material Design
+
+5. langkah selanjutnya masuk sublime dan mulai  membuat codingan pada App.Component.html 
 
 ![1](https://user-images.githubusercontent.com/62324818/88702401-75ea9080-d135-11ea-8361-986e01270ae0.PNG)
 
