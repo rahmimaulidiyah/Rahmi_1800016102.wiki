@@ -32,9 +32,11 @@
 
 ![8](https://user-images.githubusercontent.com/62324818/88702493-9c103080-d135-11ea-9f17-81db8d96d181.PNG)
 
+8. berikut tampilan pada halaman
 
 ![9](https://user-images.githubusercontent.com/62324818/88702504-9f0b2100-d135-11ea-9457-8f4533872a20.PNG)
 
+9. klik tombol tambahkan jadwal untuk menambahkan jadwal, masukkan nama grup, tanggal dan waktu akan tanyangnya kemudian save. 
 
 ![10](https://user-images.githubusercontent.com/62324818/88702521-a3373e80-d135-11ea-8fb2-0f16810a103f.PNG)
 
