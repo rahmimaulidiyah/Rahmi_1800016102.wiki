@@ -52,3 +52,10 @@
 
 ![13](https://user-images.githubusercontent.com/62324818/88702558-af230080-d135-11ea-8645-63493fa54a4f.PNG)
 
+13. selanjutnya klik tombol edit untuk mengedit data seperti gambar di bawah ini, setelah di edit klik simpan.
+
+![14](https://user-images.githubusercontent.com/62324818/88929279-1d85d100-d2a4-11ea-8f1d-05d46952ffe0.PNG)
+
+14. berikut tampilan halaman yang datanya sudah di edit.
+
+![15](https://user-images.githubusercontent.com/62324818/88929283-1f4f9480-d2a4-11ea-825c-6426c22413d5.PNG)
