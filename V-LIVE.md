@@ -36,16 +36,19 @@
 
 ![9](https://user-images.githubusercontent.com/62324818/88702504-9f0b2100-d135-11ea-9457-8f4533872a20.PNG)
 
-9. klik tombol tambahkan jadwal untuk menambahkan jadwal, masukkan nama grup, tanggal dan waktu akan tanyangnya kemudian save. 
+9. klik tombol tambahkan jadwal grup untuk menambahkan jadwal, masukkan nama grup, tanggal dan waktu akan tanyangnya kemudian save. 
 
 ![10](https://user-images.githubusercontent.com/62324818/88702521-a3373e80-d135-11ea-8fb2-0f16810a103f.PNG)
 
+10. berikut tampilan pada halam yang telah berhasil di tambahkan jadwal tayang grup.
 
 ![11](https://user-images.githubusercontent.com/62324818/88702531-a6cac580-d135-11ea-8974-0628d3754862.PNG)
 
+11. selanjutnya klik hapus untuk menghapus jadwal grup
 
 ![12](https://user-images.githubusercontent.com/62324818/88702541-aaf6e300-d135-11ea-8f66-708e9922fdd5.PNG)
 
+12. tampilan pada halaman yang sudah di hapus jadwal grupnya.
 
 ![13](https://user-images.githubusercontent.com/62324818/88702558-af230080-d135-11ea-8645-63493fa54a4f.PNG)
 
