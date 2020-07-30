@@ -6,11 +6,10 @@
 
 4. kemudian  mengetikkan perintah di cmd ng add @angular/material  untuk memasang Material Design
 
-5. langkah selanjutnya masuk sublime dan mulai  membuat codingan pada Tambah.Component.html 
+5. langkah selanjutnya masuk sublime dan mulai  membuat codingan seperti gambar di bawah ini.
 
 ![1](https://user-images.githubusercontent.com/62324818/88702401-75ea9080-d135-11ea-8361-986e01270ae0.PNG)
 
-6. 
 
 ![2](https://user-images.githubusercontent.com/62324818/88702411-784cea80-d135-11ea-9f68-cd03947f9ff5.PNG)
 
