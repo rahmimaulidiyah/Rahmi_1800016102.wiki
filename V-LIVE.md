@@ -1,4 +1,4 @@
-1. Membuka CMD keludian ketikkan ng v live utntuk membuat aplikasi angular. 
+1. Membuka CMD keludian ketikkan ng v live untuk membuat aplikasi angular. 
 
 2. Setelah selesai menginstall buka cmd baru dan mengetik cd, cd v live, ng s --o Untuk memastikan bahwa aplikasi Angular sudah berhasil dibuat
  
@@ -7,6 +7,10 @@
 4. kemudian  mengetikkan perintah di cmd ng add @angular/material  untuk memasang Material Design
 
 5. langkah selanjutnya masuk sublime dan mulai  membuat codingan seperti gambar di bawah ini.
+
+6. selanjutanya membuat database seperti gambar di bawah ini
+
+![7](https://user-images.githubusercontent.com/62324818/88702485-987ca980-d135-11ea-8789-051c50b198d8.PNG)
 
 ![1](https://user-images.githubusercontent.com/62324818/88702401-75ea9080-d135-11ea-8361-986e01270ae0.PNG)
 
@@ -24,9 +28,7 @@
 
 ![6](https://user-images.githubusercontent.com/62324818/88702466-93b7f580-d135-11ea-9ff5-2cb87cb060d0.PNG)
 
-
-![7](https://user-images.githubusercontent.com/62324818/88702485-987ca980-d135-11ea-8789-051c50b198d8.PNG)
-
+7. 
 
 ![8](https://user-images.githubusercontent.com/62324818/88702493-9c103080-d135-11ea-9f17-81db8d96d181.PNG)
 
